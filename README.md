@@ -2,7 +2,7 @@
 
 # AI Act Logbook
 
-A tamper-evident log of what your AI system did, for EU AI Act record-keeping.
+A chained record of what your AI system did, kept for EU AI Act record-keeping.
 
 **Not built yet.** This is a fake door: a waitlist page that asks whether people want AI Act Logbook before anything is built.
 It takes no payment, sets no cookie and loads nothing from outside the page. Sign-ups travel from the visitor's own email
