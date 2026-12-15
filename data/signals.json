@@ -1,0 +1,191 @@
+{
+  "venture": "AI Act Logbook",
+  "scannedAt": "2026-12-15T17:47:25.691Z",
+  "rule": "Counted: Hacker News stories and GitHub issues from the last 365 days whose title carries every word of the search, one per site and title. Download counts, repeats and hits judged off-topic are not counted.",
+  "signals": [
+    {
+      "site": "news.ycombinator.com",
+      "title": "Show HN: EuConform – Offline-first EU AI Act compliance tool (open source)",
+      "url": "https://news.ycombinator.com/item?id=46557823",
+      "posted": "2026-01-09T19:11:57Z",
+      "points": 71,
+      "comments": 49
+    },
+    {
+      "site": "news.ycombinator.com",
+      "title": "Show HN: OpenComplAI – open-source EU AI Act compliance checks in CI/CD",
+      "url": "https://news.ycombinator.com/item?id=49296432",
+      "posted": "2026-08-14T09:29:23Z",
+      "points": 7,
+      "comments": 0
+    },
+    {
+      "site": "news.ycombinator.com",
+      "title": "EU AI Act compliance, scan your repo and get automatic results",
+      "url": "https://news.ycombinator.com/item?id=49106386",
+      "posted": "2026-07-30T05:33:41Z",
+      "points": 4,
+      "comments": 2
+    },
+    {
+      "site": "news.ycombinator.com",
+      "title": "Our EU AI Act compliance engine has zero LLM calls, and CI blocks adding any",
+      "url": "https://news.ycombinator.com/item?id=49830570",
+      "posted": "2026-09-24T13:50:46Z",
+      "points": 4,
+      "comments": 1
+    },
+    {
+      "site": "news.ycombinator.com",
+      "title": "Affordable and automated EU AI Act compliance",
+      "url": "https://news.ycombinator.com/item?id=49180490",
+      "posted": "2026-08-05T09:29:15Z",
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "site": "news.ycombinator.com",
+      "title": "ToTra – open-source LLM gateway with GDPR/EU AI Act compliance",
+      "url": "https://news.ycombinator.com/item?id=48420028",
+      "posted": "2026-06-06T00:16:10Z",
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "site": "news.ycombinator.com",
+      "title": "Show HN: Open-Source Article 12 Logging Infrastructure for the EU AI Act",
+      "url": "https://news.ycombinator.com/item?id=47230438",
+      "posted": "2026-03-03T10:11:44Z",
+      "points": 42,
+      "comments": 10
+    },
+    {
+      "site": "news.ycombinator.com",
+      "title": "AI agent audit trails: what regulators need to see",
+      "url": "https://news.ycombinator.com/item?id=50746822",
+      "posted": "2026-12-03T15:05:46Z",
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "site": "news.ycombinator.com",
+      "title": "The AI coding agent audit trail tool",
+      "url": "https://news.ycombinator.com/item?id=46846849",
+      "posted": "2026-02-01T15:32:25Z",
+      "points": 3,
+      "comments": 1
+    },
+    {
+      "site": "news.ycombinator.com",
+      "title": "HOM Local- a memory kernel for AI agents with audit trail and source attribution",
+      "url": "https://news.ycombinator.com/item?id=48443074",
+      "posted": "2026-06-08T09:27:13Z",
+      "points": 2,
+      "comments": 1
+    },
+    {
+      "site": "news.ycombinator.com",
+      "title": "I built Ponytrail, a local audit trail for AI coding-agent edits",
+      "url": "https://news.ycombinator.com/item?id=48631043",
+      "posted": "2026-06-22T14:54:59Z",
+      "points": 24,
+      "comments": 13
+    },
+    {
+      "site": "news.ycombinator.com",
+      "title": "Show HN: K9 Audit – Causal intent-execution audit trail for AI agents",
+      "url": "https://news.ycombinator.com/item?id=47344702",
+      "posted": "2026-03-12T00:40:09Z",
+      "points": 5,
+      "comments": 3
+    },
+    {
+      "site": "news.ycombinator.com",
+      "title": "Show HN: Tamper-evident audit trail for AI coding agent activity",
+      "url": "https://news.ycombinator.com/item?id=48548225",
+      "posted": "2026-06-15T23:01:09Z",
+      "points": 4,
+      "comments": 4
+    },
+    {
+      "site": "github.com",
+      "title": "Plans for EU AI Act compliance (Text Watermarking)?",
+      "url": "https://github.com/NVIDIA/hyperflare-inference/issues/1132",
+      "posted": "2026-12-15T13:45:57Z",
+      "points": null,
+      "comments": 0
+    },
+    {
+      "site": "github.com",
+      "title": "[P46c] Compliance evidence pack: AI Act Art. 50, KIDS Act age assurance, crisis escalation",
+      "url": "https://github.com/HugoXK/lares/issues/628",
+      "posted": "2026-12-09T02:08:11Z",
+      "points": null,
+      "comments": 0
+    },
+    {
+      "site": "github.com",
+      "title": "M18: Compliance pack generator (GDPR, NIS2, DORA, EU AI Act)",
+      "url": "https://github.com/DevelApp-ai/ErpLight/issues/64",
+      "posted": "2026-12-08T09:47:22Z",
+      "points": null,
+      "comments": 5
+    },
+    {
+      "site": "github.com",
+      "title": "AI Act risk sınıfı belirlendi ve COMPLIANCE.md'ye yazıldı",
+      "url": "https://github.com/furkan-blt/meta-hackaton-deneme-repo/issues/32",
+      "posted": "2026-12-02T08:42:58Z",
+      "points": null,
+      "comments": 0
+    },
+    {
+      "site": "github.com",
+      "title": "iVDJ v6 · Phase 54: Datenschutz und Compliance (revDSG, DSGVO, EU AI Act)",
+      "url": "https://github.com/MarcelRaschke/djjessejay-demos/issues/26",
+      "posted": "2026-12-10T15:38:02Z",
+      "points": null,
+      "comments": 0
+    },
+    {
+      "site": "github.com",
+      "title": "Compliance: CRA/AI Act citations, sign-off convention",
+      "url": "https://github.com/plurano/sveltesentio/issues/524",
+      "posted": "2026-11-07T14:38:40Z",
+      "points": null,
+      "comments": 0
+    },
+    {
+      "site": "github.com",
+      "title": "Score the Agent Audit Trail IETF draft (draft-sharif-agent-audit-trail)",
+      "url": "https://github.com/fraseragain/authrty-agent-id-market-overview/issues/26",
+      "posted": "2026-12-13T13:02:40Z",
+      "points": null,
+      "comments": 0
+    },
+    {
+      "site": "github.com",
+      "title": "Scheduled run failing: Agent audit trail",
+      "url": "https://github.com/Danathar/atomic-image-builder/issues/834",
+      "posted": "2026-11-01T05:26:55Z",
+      "points": null,
+      "comments": 29
+    },
+    {
+      "site": "github.com",
+      "title": "20 Audit trails when an agent wrote the change",
+      "url": "https://github.com/aleksandrd/posting/issues/21",
+      "posted": "2026-12-03T08:22:42Z",
+      "points": null,
+      "comments": 0
+    },
+    {
+      "site": "github.com",
+      "title": "Agent audit log — append-only tool call trail",
+      "url": "https://github.com/vaishalidbpatil/portfolio-integrations/issues/3",
+      "posted": "2026-11-17T17:13:56Z",
+      "points": null,
+      "comments": 0
+    }
+  ]
+}

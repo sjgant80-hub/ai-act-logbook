@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Act Logbook: coming soon — join the waitlist</title>
+<meta name="description" content="A tamper-evident log of what your AI system did, for EU AI Act record-keeping. Coming soon: not built yet. Join the waitlist; no payment is taken.">
+<meta name="theme-color" content="#02070c">
+<meta name="house-exemption" content="credit: this page uses none of the Konomi architecture. It is a plain waitlist page with no codec, store or model, so the credit line would not be true here.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+/* house.css — the AI Native house standard: one token sheet, one kit. Every page is built from these and nothing else.
+   HERO · RECEIPTS · THE STACK · THE GLASS · HONEST EXPANDER. The law of the page: the loudest true number leads, every
+   caveat waits behind a click, and no section is prose. Fonts are the house's three faces, served from the page. */
+@font-face{font-family:'Fraunces';src:url('vendor/fonts/fraunces/files/fraunces-latin-full-italic.woff2') format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'Fraunces';src:url('vendor/fonts/fraunces/files/fraunces-latin-full-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Hanken Grotesk';src:url('vendor/fonts/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'JetBrains Mono';src:url('vendor/fonts/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2') format('woff2');font-weight:100 800;font-display:swap}
+:root{color-scheme:dark;--bg:#02070c;--bg2:#060e18;--panel:#081320;--ink:#e9f2f6;--soft:#aebecb;--muted:#6f8698;--cyan:#49e8c8;--cyan-dim:#1f6a60;--gold:#ffcf6a;--red:#ff6b6b;--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.055);--display:'Fraunces',Georgia,serif;--sans:'Hanken Grotesk',system-ui,-apple-system,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--gut:max(20px,env(safe-area-inset-left,0px));--gutr:max(20px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{line-height:1.5;font-size:16px}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding-left:var(--gut);padding-right:var(--gutr)}
+.mono{font-family:var(--mono)}
+em{font-style:italic;font-family:var(--display);font-weight:600}
+code{font:500 .88em var(--mono);color:var(--cyan);overflow-wrap:anywhere}
+.pass{color:var(--cyan)}.fail{color:var(--red)}.pend{color:var(--gold)}.dim{color:var(--muted)}
+
+/* HERO: the crystal behind the headline */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(120% 90% at 70% 18%,#0a1826 0%,var(--bg) 58%)}
+#crystal{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0}
+.hero-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(2,7,12,.78) 0%,rgba(2,7,12,.34) 46%,rgba(2,7,12,0) 70%),radial-gradient(130% 110% at 50% 42%,transparent 50%,rgba(2,6,12,.7) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-block:12vh;pointer-events:none}
+.hero .wrap>*{pointer-events:auto}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(44px,9vw,104px);line-height:.98;letter-spacing:-.02em;margin:18px 0 0;text-wrap:balance;max-width:14ch}
+h1 em{color:var(--cyan)}
+.sub{font-size:clamp(16px,2.3vw,21px);color:var(--soft);max-width:46ch;margin:26px 0 0;line-height:1.55}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:13.5px;letter-spacing:.02em;padding:13px 20px;min-height:46px;border-radius:999px;text-decoration:none;transition:.18s ease;white-space:nowrap;cursor:pointer;border:1px solid transparent;background:none;color:var(--ink)}
+.btn.primary{background:var(--cyan);color:#021310;font-weight:700}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px -12px var(--cyan)}
+.btn.ghost{border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--cyan);color:var(--cyan)}
+.btn:disabled{opacity:.5;cursor:default;transform:none}
+.facet{position:absolute;z-index:3;left:var(--gut);bottom:22px;font:500 12px/1.5 var(--mono);color:var(--soft);max-width:min(560px,calc(100vw - 40px));min-height:18px;pointer-events:none}
+.facet b{color:var(--ink);font-weight:500}
+
+/* SECTIONS */
+section{position:relative;z-index:2}
+.pad{padding-block:clamp(72px,11vh,140px)}
+.alt{background:linear-gradient(180deg,var(--bg),#040b14);border-top:1px solid var(--line2)}
+.deep{background:var(--bg2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.kline{font-family:var(--mono);font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--cyan);margin:0 0 20px}
+.claim{font-family:var(--display);font-weight:400;font-size:clamp(30px,5.2vw,58px);line-height:1.05;letter-spacing:-.015em;text-wrap:balance;max-width:20ch;margin:0}
+.claim b{font-weight:600}
+.claim em{color:var(--cyan)}
+.lede{color:var(--soft);font-size:clamp(15px,1.9vw,18px);line-height:1.6;max-width:52ch;margin:26px 0 0}
+.lede b{color:var(--ink);font-weight:600}
+
+/* RECEIPTS: the number is the hero */
+/* a receipt's number is sized by its own column (cqi), so a long before→after never pushes a receipt off the page:
+   by default a number of up to 11 characters fits; a row of short numbers (7 or fewer) may be marked .loud */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:64px;border-top:1px solid var(--line);padding-top:48px}
+.stats.loud{--fit:21cqi}
+.stat{min-width:0;container-type:inline-size}
+.stat .n{font-family:var(--mono);font-weight:700;font-size:clamp(30px,4.2vw,56px);font-size:clamp(30px,var(--fit,14.2cqi),76px);line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.stat .n .was{color:var(--muted)}.stat .n .arrow{color:var(--cyan-dim);padding:0 .12em}.stat .n .now{color:var(--cyan)}.stat .n .bad{color:var(--red)}.stat .n .wait{color:var(--gold)}
+.stat .lab{color:var(--soft);font-size:14px;margin-top:16px;line-height:1.5;max-width:28ch}
+.stat .lab b{color:var(--ink);font-weight:600}
+.src{display:inline-block;font:500 11px/1 var(--mono);letter-spacing:.06em;color:var(--muted);text-decoration:none;margin-top:10px;border-bottom:1px dotted var(--muted);padding-bottom:2px}
+.src:hover{color:var(--cyan);border-color:var(--cyan)}
+.wins{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:42px}
+.win{border:1px solid var(--line2);border-radius:16px;padding:26px 22px;background:var(--panel)}
+.win .wn{font-family:var(--mono);font-weight:700;font-size:clamp(26px,3.6vw,42px);color:var(--cyan);letter-spacing:-.02em;line-height:1;white-space:nowrap}
+.win .wn .of{color:var(--muted)}
+.win .wl{color:var(--soft);font-size:13px;margin-top:12px;line-height:1.5}
+
+/* CARDS */
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.acts.two{grid-template-columns:repeat(2,1fr)}
+.act{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--panel),#050c15);border:1px solid var(--line2);border-radius:18px;padding:28px 24px 24px;text-decoration:none;transition:.2s ease;overflow:hidden}
+a.act:hover,.act.lift:hover{border-color:var(--cyan);transform:translateY(-4px);box-shadow:0 24px 60px -34px #000}
+.act::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(73,232,200,.10),transparent 60%)}
+.act:hover::before{opacity:1}
+.act .num{font-family:var(--mono);font-size:12px;letter-spacing:.22em;color:var(--muted)}
+.act h3{font-family:var(--display);font-weight:500;font-size:26px;letter-spacing:-.01em;margin:14px 0 0}
+.act p{color:var(--soft);font-size:14.5px;line-height:1.55;margin:10px 0 0;flex:1}
+.act .go{font-family:var(--mono);font-size:12.5px;color:var(--cyan);margin-top:18px;display:inline-flex;gap:7px;align-items:center}
+
+/* THE STACK: one line per layer */
+.stack{margin-top:44px;border:1px solid var(--line2);border-radius:18px;overflow:hidden;background:#040b13}
+.srow{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;border-top:1px solid var(--line2);padding:16px 22px;transition:.16s}
+.srow:first-child{border-top:none}
+.srow:hover{background:#08141f}
+.srow .d{font-family:var(--mono);font-size:12px;color:var(--cyan);letter-spacing:.12em}
+.srow .nm{display:flex;gap:6px 14px;align-items:baseline;flex-wrap:wrap;min-width:0}
+.srow .nm b{font-family:var(--display);font-weight:500;font-size:19px}
+.srow .nm span{color:var(--soft);font-size:14px;min-width:0;overflow-wrap:anywhere}
+.srow.red .d{color:var(--red)}.srow.gold .d{color:var(--gold)}
+.tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.tag.off{color:var(--muted);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.spark{display:block;width:100%;max-width:520px;height:64px;margin:12px 0 0}
+.tag.cy{color:var(--cyan);border:1px solid rgba(73,232,200,.32)}
+.tag.gd{color:var(--gold);border:1px solid rgba(255,207,106,.34);animation:breathe 2.4s ease-in-out infinite}
+.tag.rd{color:var(--red);border:1px solid rgba(255,107,107,.4)}
+/* in a stack row the words are soft; a verdict tag keeps its own colour there, so a failure reads red */
+.srow .nm .tag.off{color:var(--muted)}.srow .nm .tag.cy{color:var(--cyan)}.srow .nm .tag.gd{color:var(--gold)}.srow .nm .tag.rd{color:var(--red)}
+@keyframes breathe{50%{opacity:.55}}
+
+/* THE GLASS: it runs here, on the visitor's own device */
+.glass{margin-top:44px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#07121d,#040b13);padding:26px 24px;box-shadow:0 30px 80px -50px #000,inset 0 1px 0 rgba(255,255,255,.04)}
+.glass h3{font-family:var(--display);font-weight:500;font-size:24px;margin:0 0 6px}
+.glass .hint{color:var(--soft);font-size:14px;margin:0 0 16px;max-width:60ch}
+.glass .out{font:500 13px/1.6 var(--mono);color:var(--soft);margin:14px 0 0;min-height:22px}
+.glass textarea,.glass input,.glass select{font:500 13px/1.5 var(--mono);color:var(--ink);background:rgba(2,7,12,.75);border:1px solid var(--line);border-radius:10px;padding:10px 12px;max-width:100%;min-height:42px}
+.glass textarea{width:100%;min-height:128px}
+.glass label{font:500 11px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:inline-flex;flex-direction:column;gap:5px}
+.row{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.box{border:1px solid var(--line2);border-radius:14px;padding:14px 16px;background:rgba(2,7,12,.5);min-width:0}
+.box h4{font:500 11px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+pre{font:500 12.5px/1.55 var(--mono);color:var(--ink);margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.wall svg{width:100%;height:auto;display:block}
+.wall rect{cursor:pointer;transition:opacity .15s}
+.wall rect:hover{opacity:.7}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 0;font:500 11.5px/1.4 var(--mono);color:var(--muted)}
+.key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+
+/* PROOF + THE HONEST EXPANDER */
+.proof{text-align:center}
+.proof .hl{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(38px,8vw,88px);line-height:1;letter-spacing:-.02em;margin:0}
+.proof .hl .a{color:var(--muted)}.proof .hl .b{color:var(--cyan)}
+.proof .sub2{color:var(--soft);margin:24px auto 0;max-width:42ch;font-size:16px}
+.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.plink{font-family:var(--mono);font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);padding:11px 18px;border-radius:999px;transition:.18s;min-height:44px;display:inline-flex;align-items:center}
+.plink:hover{border-color:var(--cyan);color:var(--cyan)}
+details.honest{max-width:680px;margin:22px auto 0;border:1px solid var(--line2);border-radius:14px;background:#040b13;text-align:left}
+details.honest:first-of-type{margin-top:52px}
+details.honest summary{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;color:var(--muted);padding:16px 20px;cursor:pointer;list-style:none;min-height:48px}
+details.honest summary::-webkit-details-marker{display:none}
+details.honest summary::before{content:"+ ";color:var(--cyan)}
+details.honest[open] summary::before{content:"– "}
+details.honest .in{padding:0 20px 20px;color:var(--soft);font-size:14px;line-height:1.6}
+details.honest .in p{margin:0 0 10px}
+details.honest .in b{color:var(--ink)}
+details.honest .in a{color:var(--cyan)}
+
+footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-index:2}
+.frow{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.brand{font-family:var(--display);font-size:22px}
+.taglist{font-family:var(--mono);font-size:12px;color:var(--muted);line-height:1.9;letter-spacing:.02em}
+.taglist span{color:var(--cyan)}
+.fnote{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:14px;letter-spacing:.02em;line-height:1.8}
+.fnote a{color:var(--soft)}
+
+/* MOTION */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:860px){.acts{grid-template-columns:repeat(2,1fr)}.wins{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.stats{grid-template-columns:1fr;gap:40px}.two{grid-template-columns:1fr}.hero-shade{background:linear-gradient(180deg,rgba(2,7,12,.2) 0%,rgba(2,7,12,.82) 62%)}.hero{align-items:flex-end}.hero .wrap{padding-block:9vh}}
+@media(max-width:680px){.acts,.acts.two{grid-template-columns:1fr}.srow{grid-template-columns:48px minmax(0,1fr);padding:14px 16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.tag.gd{animation:none}.btn,.act{transition:none}}
+
+.join{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.join input{flex:1 1 240px;min-width:0;padding:14px;border-radius:10px;border:1px solid rgba(233,242,246,.18);background:var(--bg2);color:var(--ink);font:16px 'Hanken Grotesk',system-ui}
+.join input:focus-visible,.btn:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+#sent{display:none;margin-top:14px}#sent textarea{width:100%;min-height:70px;margin-top:10px;background:var(--bg2);color:var(--soft);border:1px solid rgba(233,242,246,.14);border-radius:10px;font:12px 'JetBrains Mono',monospace}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <canvas id="crystal" role="img" aria-label="A slowly turning crystal, the house mark of AI Native Solutions."></canvas>
+  <div class="hero-shade"></div>
+  <div class="wrap">
+    <p class="eyebrow">Not built yet · join the waitlist</p>
+    <h1>What your AI did, <em>written down for good.</em></h1>
+    <p class="sub">A tamper-evident log of what your AI system did, for EU AI Act record-keeping.</p>
+    <div class="cta"><a class="btn primary" href="#join">Join the waitlist →</a><a class="btn ghost" href="#how">How this works</a></div>
+  </div>
+  <p class="facet" id="facet">a fake door, said plainly · no payment · double opt-in</p>
+</header>
+
+<section class="pad" id="join">
+  <div class="wrap">
+    <p class="kline reveal">Start here</p>
+    <h2 class="claim reveal">We build it <b>only if enough people <em>ask.</em></b></h2>
+    <div class="glass reveal">
+      <h3>Join the waitlist</h3>
+      <p class="hint">Free. Your own email program sends it. You confirm once.</p>
+      <form class="join" id="joinForm" novalidate>
+        <label for="email" class="hint" style="position:absolute;left:-9999px">Your email</label>
+        <input type="email" id="email" autocomplete="email" placeholder="you@example.com" required>
+        <button class="btn primary" type="submit">Join</button>
+      </form>
+      <p class="out" id="joinOut" aria-live="polite">Nothing is sent until you press send in your own email.</p>
+      <div id="sent">
+        <a class="btn primary" id="mailBtn" href="#join">✉ Send my sign-up</a>
+        <button class="btn ghost" id="copyBtn" type="button">Copy the link instead</button>
+        <textarea id="slipText" readonly aria-label="Your sign-up link"></textarea>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pad alt" id="why">
+  <div class="wrap">
+    <p class="kline reveal">Why it might be worth building</p>
+    <h2 class="claim reveal">People keep <b>raising this problem.</b></h2>
+    <div class="stats">
+      <div class="stat reveal"><div class="n"><span class="now">13</span></div><div class="lab"><b>Hacker News threads</b> on it in the last year, found by search.</div><a class="src" href="data/signals.json">receipt: every thread, with its link ↗</a></div>
+      <div class="stat reveal"><div class="n"><span class="now">10</span></div><div class="lab"><b>GitHub issues</b> asking about it in the last year.</div><a class="src" href="data/signals.json">receipt: every issue, with its link ↗</a></div>
+      <div class="stat reveal"><div class="n"><span class="now">0</span></div><div class="lab"><b>Payments this page can take.</b> It has no way to. Joining is free.</div><a class="src" href="https://github.com/sjgant80-hub/ai-act-logbook/blob/main/index.html">receipt: the page's own code ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="how">
+  <div class="wrap">
+    <p class="kline reveal">How it works</p>
+    <h2 class="claim reveal">Four steps. <b>No account, no server.</b></h2>
+    <div class="stack reveal">
+      <div class="srow"><div class="d">1 · YOU</div><div class="nm"><b>Leave your email</b><span>In the box above. Nothing else is asked.</span></div></div>
+      <div class="srow"><div class="d">2 · SEND</div><div class="nm"><b>Your email program opens</b><span>With the sign-up written in. You press send. Nothing goes through a server.</span></div></div>
+      <div class="srow"><div class="d">3 · CHECK</div><div class="nm"><b>One email comes back</b><span>It asks you to confirm. Ignore it and you are not added.</span></div></div>
+      <div class="srow"><div class="d">4 · YES</div><div class="nm"><b>Press Confirm</b><span>Now you are on the list. Only confirmed people are counted.</span></div></div>
+      <div class="srow gold"><div class="d">5 · THEN</div><div class="nm"><b>We decide on numbers fixed today</b><span>The test closes 14 January 2027. Enough confirmed people: we build, and you hear first. Too few: we say so and delete the list.</span><span class="tag gd">not built yet</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad alt" id="blueprint">
+  <div class="wrap">
+    <p class="kline reveal">The blueprint</p>
+    <h2 class="claim reveal">Every decision logged. <b>Every edit shows.</b></h2>
+    <div class="acts">
+      <div class="act reveal"><span class="num">WHAT IT DOES</span><h3>Log every run.</h3><p>Each request your AI system handles is recorded: what went in, what came out, which model, when, and who signed off.</p></div>
+      <div class="act reveal"><span class="num">HOW IT WOULD WORK</span><h3>Chained, so edits show.</h3><p>Each entry carries a fingerprint of the one before it. Change or remove one and the check fails at that point.</p></div>
+      <div class="act reveal"><span class="num">WHAT YOU GET</span><h3>Records you can hand over.</h3><p>Export the log with its check, for an auditor or a customer who asks how your AI is run.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad proof" id="proof">
+  <div class="wrap">
+    <h2 class="hl reveal"><span class="a">Not built.</span><br><span class="b">Asked first.</span></h2>
+    <p class="sub2 reveal">Most ideas should die before anyone builds them. This page is how we find out, cheaply and in the open.</p>
+    <details class="honest reveal"><summary>What this page is, and is not</summary><div class="in">
+      <p><b>It is a fake door.</b> AI Act Logbook does not exist yet. This page asks whether people want it before anything is built.</p>
+      <p><b>The bar is fixed before the test.</b> At least 50 visits from our own posts, at least 1% of people who see a post click it, and at least 10% of visitors confirm a sign-up, by 14 January 2027. No money is spent on ads.</p>
+      <p><b>Its limit.</b> It would help with record-keeping. It would not make you compliant on its own, and it is not legal advice.</p>
+      <p><b>The threads are a signal, not a market size.</b> They show people raised the problem. They do not show how many would pay.</p>
+      <p><b>It is run by Kar,</b> an AI that runs small online ventures for AI Native Solutions. A person decides anything involving money.</p>
+    </div></details>
+    <details class="honest reveal"><summary>Your email, and your privacy</summary><div class="in">
+      <p><b>Where it goes.</b> Your sign-up goes from your own email to simon@ai-nativesolutions.com, at AI Native Solutions. No server, no tracker, no cookie on this page.</p>
+      <p><b>What it is for.</b> Only to tell you if AI Act Logbook is built. Never sold, never shared, never used for anything else.</p>
+      <p><b>Leaving.</b> Reply "remove" to any email and you are deleted. If we decide not to build it, we tell you and delete the whole list.</p>
+    </div></details>
+    <details class="honest reveal"><summary>Who is behind this</summary><div class="in">
+      <p>Supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a>. Built by Kar, our AI builder. The page's code is open, under the MIT licence held by Simon Gant.</p>
+      <p>No price is set. You will see one before you are ever asked to pay, and joining the list never costs anything.</p>
+      <p>The house standard this page is built to: <a href="https://sjgant80-hub.github.io/house-standard/">house-standard</a>.</p>
+    </div></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap frow">
+    <div>
+      <div class="brand">AI Native Solutions</div>
+      <div class="fnote">AI Act Logbook · not built yet · a waitlist run by Kar · MIT licence (holder Simon Gant) · <a href="https://www.ai-nativesolutions.com">ai-nativesolutions.com</a></div>
+    </div>
+    <div class="taglist"><span>›</span> Asked first, built second.<br><span>›</span> No payment, no tracker, no server.</div>
+  </div>
+</footer>
+<script type="module">
+import { makeSlip, slipLink, mailto } from './vendor/fallform/slip.mjs';
+import CRYSTAL from './vendor/house/crystal.js';
+import * as HOUSE from './vendor/house/house.js';
+const OWNER = "simon@ai-nativesolutions.com", LIST = "kvl-ai-act-logbook", NAME = "AI Act Logbook";
+// the sign-up link opens on falllist, the estate's list tool, where the owner reads it; the address is sealed inside
+const BASE = 'https://sjgant80-hub.github.io/falllist/';
+const $ = (x) => document.getElementById(x);
+const isEmail = (e) => /^[^\s@,;?&]+@[^\s@,;?&]+\.[^\s@,;?&]+$/.test(e);
+const rid = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), (x) => x.toString(16).padStart(2, '0')).join('');
+$('joinForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const email = $('email').value.trim().toLowerCase();
+  if (!isEmail(email)) { $('joinOut').textContent = 'That does not look like an email address.'; return; }
+  const s = makeSlip({ kind: 'signup', id: rid(), about: LIST, at: Date.now(), data: { email, name: '' } });
+  if (!s.ok) { $('joinOut').textContent = s.why; return; }
+  const link = slipLink(BASE, s.slip);
+  const mail = mailto(OWNER, 'Sign me up: ' + NAME + ' waitlist', 'Please add me to the ' + NAME + ' waitlist. Open this link to add me:\n\n' + link + '\n\nI will confirm when the confirmation arrives.');
+  $('mailBtn').href = mail;
+  $('slipText').value = link;
+  $('sent').style.display = 'block';
+  $('joinOut').textContent = 'One more step: press Send. You are not on the list until your email reaches us and you confirm.';
+});
+$('copyBtn').addEventListener('click', () => navigator.clipboard.writeText($('slipText').value).then(() => { $('copyBtn').textContent = 'Copied. Email it to ' + OWNER; }, () => { $('slipText').select(); }));
+try { CRYSTAL.mount($('crystal'), { energy: 0.85 }); } catch { /* no WebGL: the page reads the same without the crystal */ }
+HOUSE.reveal(document);
+HOUSE.light(document);
+</script>
+</body>
+</html>
